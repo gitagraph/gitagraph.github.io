@@ -13,7 +13,7 @@ const MINE = new Set(["", "app.css", "app.js", "verses.json", "hubs.json", "ques
 const LAZY = ["exp/", "img/"].map(p => BASE + p);   // explanations and chapter paintings: cached as they are visited
 const ROUTES = ["chapter/", "topic/", "explore/", "people-and-ideas/", "search/", "saved/", "about/", "questions/"].map(p => BASE + p);
 const isPage = p => p === BASE || p === BASE + "index.html" || ROUTES.some(r => p.startsWith(r));
-const CDN = ["fonts.googleapis.com", "fonts.gstatic.com", "cdnjs.cloudflare.com"];
+const CDN = [];   // nothing is fetched from other servers any more (fonts and d3 are served by the site since 31 Dec 2026)
 // the site's own fonts (/shared/webfonts/ since 31 Dec 2026): kept like our own files, so reading offline keeps its typefaces
 const FONTS = "/shared/webfonts/";
 

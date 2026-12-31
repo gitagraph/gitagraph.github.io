@@ -10,7 +10,7 @@ const CORE = ["", "app.css" + V, "app.js" + V, "data.json" + V, "manifest.webman
 const MINE = new Set(["", "app.css", "app.js", "data.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon.svg"].map(p => BASE + p));
 const ROUTES = ["story/", "theme/", "themes/", "upanishad/", "texts/", "topic/", "people-and-ideas/", "search/", "saved/", "about/"].map(p => BASE + p);
 const isPage = p => p === BASE || p === BASE + "index.html" || ROUTES.some(r => p.startsWith(r));
-const CDN = ["fonts.googleapis.com", "fonts.gstatic.com"];
+const CDN = [];   // nothing is fetched from other servers any more (fonts and d3 are served by the site since 31 Dec 2026)
 // the site's own fonts (/shared/webfonts/ since 31 Dec 2026): kept like our own files, so reading offline keeps its typefaces
 const FONTS = "/shared/webfonts/";
 
