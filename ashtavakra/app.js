@@ -423,14 +423,14 @@ const UI = {
     proto:"बीटा", type:{chapter:"अध्याय",person:"व्यक्ति",concept:"विचार",section:"खंड"},
     leg:{ashtavakra:"अष्टावक्र",janaka:"जनक",hub:"पात्र / विचार"} }
 };
-Object.assign(UI.en, {linkCopiedOnly:"Link copied", more:"More", expl:"Explanation", book:"Ashtavakra Gita", trL:"", nVerses:k=>`${k} verses`,
+Object.assign(UI.en, {linkCopiedOnly:"Link copied", more:"More", expl:"Explanation", book:"Ashtavakra Gita · Ashtavakra Samhita", trL:"", nVerses:k=>`${k} verses`,
   src:"Sanskrit: Wikisource (CC BY-SA 4.0), checked against GRETIL. Translation: Gitagraph, written with AI assistance."});
-Object.assign(UI.hi, {linkCopiedOnly:"लिंक कॉपी हो गया", more:"और", expl:"व्याख्या", book:"अष्टावक्र गीता", trL:"हिन्दी अनुवाद", nVerses:k=>`${k} श्लोक`,
+Object.assign(UI.hi, {linkCopiedOnly:"लिंक कॉपी हो गया", more:"और", expl:"व्याख्या", book:"अष्टावक्र गीता · अष्टावक्र संहिता", trL:"हिन्दी अनुवाद", nVerses:k=>`${k} श्लोक`,
   src:"संस्कृत: विकिस्रोत (CC BY-SA 4.0), GRETIL से मिलाया गया। अनुवाद: गीताग्राफ़, AI की सहायता से लिखा गया।"});
 Object.assign(UI.en, {
   forallT:"Ashtavakra for all", forallLede:"For someone opening the Ashtavakra Gita for the first time, and for someone who has read it many times.",
   tagLede:"For first-time readers and for those who return to it again and again.",
-  tagHook:"Who am I, beyond what I do and what I own? A king puts that question to a young sage, and this short book is the answer they work out together, one verse at a time.",
+  tagHook:"Who am I, beyond what I do and what I own? A king puts that question to a young sage, and this short book, also called the Ashtavakra Samhita, is the answer they work out together, one verse at a time.",
   whyT:"Why read it?",
   why:['<b>It starts with a direct question.</b> King Janaka asks how to find knowledge, freedom and detachment (<a href="#v1-1">1.1</a>). The sage answers at once, without rituals or preliminaries.',
     '<b>It names a few ideas and stays with them.</b> You are the witness of body and mind, not the things you watch (<a href="#v1-3">1.3</a>); bondage is the mind wanting and grabbing, freedom is when it stops (<a href="#v8-1">8.1–2</a>); the one who is content already has what practice is for (<a href="#v17-1">17.1</a>).',
@@ -729,7 +729,7 @@ function render(keepScroll){
     else if(route.name==="explore"){ ttl.textContent = u().explore; view.innerHTML = exploreView(); startGraph(); }
     wireCommon();
     // a built page arrives with its own search-friendly title; keep it until the reader moves on
-    if(!(BASE && firstRender)) document.title = route.name==="home" ? (isHi() ? "अष्टावक्र गीता · संस्कृत, हिंदी और अंग्रेज़ी" : "Ashtavakra Gita · Sanskrit, English and Hindi") : `${ttl.textContent} · ${isHi() ? "अष्टावक्र गीता" : "Ashtavakra Gita"}`;
+    if(!(BASE && firstRender)) document.title = route.name==="home" ? (isHi() ? "अष्टावक्र गीता (अष्टावक्र संहिता) · संस्कृत, हिंदी और अंग्रेज़ी" : "Ashtavakra Gita (Ashtavakra Samhita) · Sanskrit, English, Hindi") : `${ttl.textContent} · ${isHi() ? "अष्टावक्र गीता" : "Ashtavakra Gita"}`;
     if(restoreY != null){ const y = restoreY; restoreY = null; window.scrollTo(0, y); requestAnimationFrame(() => window.scrollTo(0, y)); setTimeout(() => { if(Math.abs(window.scrollY - y) > 4) window.scrollTo(0, y); }, 250); }
     else if(!(keepScroll || same)) window.scrollTo(0,0);
   };
