@@ -2,6 +2,8 @@
 body.smv-page .gtabs,body.smv-page header.top .gnav,body.smv-page header.top .gsearch{display:none!important}
 body.smv-page{padding-bottom:env(safe-area-inset-bottom,0px)!important}
 body.smv-page header.top #lang{margin-left:auto}
+body.smv-page header.top .gg{display:flex;align-items:center;flex:none;min-height:44px;padding-right:12px;margin-right:2px;border-right:1px solid var(--line)}
+body.smv-page header.top .gg .mark{width:28px;height:28px}
 .sm-sw{max-width:1180px;margin:0 auto;padding:0 56px}
 .sm-sv-kick{font:600 12px var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
 :root[lang=hi] .sm-sv-kick{letter-spacing:.04em;font-size:13.5px}
