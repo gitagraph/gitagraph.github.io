@@ -1015,6 +1015,7 @@ function homeView(){
   return `<section class="hero"><p class="skt">श्रीमद्भगवद्गीता</p><h1>${isHi() ? "भगवद्गीता" : "The Bhagavad Gita"}</h1></section>
   <section class="tagline"><h2>${esc(u().forallT)}</h2><p class="hook">${esc(u().tagHook)}</p></section>
   ${aboutBlock(!last)}
+  <p class="xl" lang="${lang}"><a href="${(typeof BASE === "string" && BASE ? BASE.replace(/[^/]+\/$/, "") : "/")}puranas/${isHi() ? "" : "en/"}bhagavata-purana/">${isHi() ? "श्रीकृष्ण की अपनी कथा: भागवत पुराण →" : "Krishna's own story: the Bhagavata Purana →"}</a></p>
   ${last ? `<a class="contbar" href="#${last.id}"><span><b>${esc(u().contL)}</b> · ${last.ref} ${esc(name(CH[last.c-1]))}</span><span aria-hidden="true">→</span></a>` : ""}
   <section class="votd" aria-label="${esc(u().votd)}"><p class="eyebrow">${esc(u().votd)} · ${vd.ref}</p>
     ${prefs.sa ? `<p class="sa" lang="sa">${s.body.map(saH).join("<br>")}</p>` : ""}

@@ -9,11 +9,17 @@
 - [Ashtavakra Gita](https://gitagraph.com/ashtavakra/): all 298 verses in 20 chapters, the sage Ashtavakra's teaching to King Janaka on the Self, freedom and stillness.
 - [Upanishads](https://gitagraph.com/upanishads/): 27 stories from nine principal Upanishads (Nachiketa and Death, Satyakama, Shvetaketu "You are that", Maitreyi, Gargi and more), retold from the Sanskrit with the key verses.
 - [Panchatantra](https://gitagraph.com/panchatantra/): all five books, 72 stories told inside one another, in English and Hindi with the Sanskrit verses. Each story has its moral. Full list: https://gitagraph.com/panchatantra/stories/
+- [Vedas](https://gitagraph.com/vedas/): well-known hymns and mantras from the Rigveda, Yajurveda, Samaveda and Atharvaveda (Gayatri Mantra, Mahamrityunjaya Mantra, Purusha Sukta, Nasadiya Sukta, Rudram and more), each mantra in Sanskrit with meaning and a short explanation.
+- [Puranas](https://gitagraph.com/library/puranas/): the Shiv Purana chapter by chapter and stories from the Bhagavata Purana, in Sanskrit with Hindi and English. English: https://gitagraph.com/puranas/en/ ; Hindi: https://gitagraph.com/puranas/
+- [Samvad](https://gitagraph.com/samvad/): famous dialogues and debates retold from the Sanskrit: Ashtavakra and Bandi, Yudhishthira and the Yaksha (Yaksha Prashna), Savitri and Yama.
+- [Sanatan Patrika](https://gitagraph.com/patrika/): a short daily read drawn from these texts.
 
 ## Hindi
 
 - [गीताग्राफ़ (Hindi home)](https://gitagraph.com/hi/)
 - [पंचतंत्र की कहानियाँ](https://gitagraph.com/panchatantra/hi/stories/)
+- [वेद](https://gitagraph.com/hi/vedas/)
+- [शिव पुराण और भागवत पुराण](https://gitagraph.com/puranas/)
 
 ## About
 

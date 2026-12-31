@@ -724,6 +724,7 @@ function homeView(){
   const core = S.filter(s=>s.tier!=="deeper"), deep = S.filter(s=>s.tier==="deeper");
   return `<header class="thead"><h1>${isHi() ? "उपनिषदों की कथाएँ" : "Stories from the Upanishads"}</h1><p class="desc" lang="${lang}">${esc(u().tagLede)}</p></header>
   ${aboutBlock(true)}
+  <p class="xl" lang="${lang}"><a href="${(typeof BASE === "string" && BASE ? BASE.replace(/[^/]+\/$/, "") : "/")}samvad/">${isHi() ? "महाकाव्यों से और संवाद: संवाद →" : "More dialogues from the epics: Samvad →"}</a></p>
   ${START.length ? `<h2 class="sec">${esc(u().startHere)}</h2>${storyGrid(START.map(id=>SB.get(id)), {numbered:true, insight:true, noFor:true, cls:"path"})}` : ""}
   <h2 class="sec">${esc(u().themes)}</h2>${themeChips(TH.filter(t=>t.ss.length))}
   <h2 class="sec">${esc(u().allStories)}</h2>${storyGrid(core, {plain:true})}
@@ -889,9 +890,10 @@ function textsView(){
   <ul class="ilist">${UP.map(x => `<li><a class="uprow" href="#u-${x.id}"><span class="nm">${esc(L(x,"name"))}<span class="skt">${esc(x.native)}</span></span>
     <span class="ct"><b>${x.ss.length}</b>${esc(isHi()?"कथाएँ":"stories")}</span><span class="mt" lang="${lang}">${esc(L(x,"veda"))} · ${esc(L(x,"desc"))}</span></a></li>`).join("")}</ul>`;
 }
+const VEDA_PAGE = {isha:"yajurveda", brihadaranyaka:"yajurveda", katha:"yajurveda", taittiriya:"yajurveda", kena:"samaveda", chandogya:"samaveda", prashna:"atharvaveda", mundaka:"atharvaveda", mandukya:"atharvaveda"};   // each Upanishad's Veda page under /vedas/
 function upView(x){
   return `<header class="thead"><span class="pill"><i class="dot d-up"></i>${esc(u().upanishad)}</span><h1>${esc(L(x,"name"))}</h1><p class="sk">${esc(x.native)}</p>
-    <p class="meta">${esc(L(x,"veda"))}</p><p class="desc" lang="${lang}">${esc(L(x,"desc"))}</p><p class="desc muted" lang="${lang}" style="font-size:15px">${esc(L(x,"period"))}</p></header>
+    <p class="meta">${VEDA_PAGE[x.id] ? `<a href="${(typeof BASE === "string" && BASE ? BASE.replace(/[^/]+\/$/, "") : "/")}${isHi() ? "hi/" : ""}vedas/${VEDA_PAGE[x.id]}/">${esc(L(x,"veda"))} →</a>` : esc(L(x,"veda"))}</p><p class="desc" lang="${lang}">${esc(L(x,"desc"))}</p><p class="desc muted" lang="${lang}" style="font-size:15px">${esc(L(x,"period"))}</p></header>
     <h2 class="sec">${esc(u().nStories(x.ss.length))}</h2>${storyGrid(x.ss)}`;
 }
 function topicView(h){

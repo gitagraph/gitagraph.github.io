@@ -181,6 +181,9 @@ details.how .howbody{padding-bottom:16px}
 @media (max-width:699px){ .top .helpbtn{display:none} .sheet .helprow{display:inline-flex} }
 
 .tagline{padding:2px 0 4px}
+/* one line that leads to a related book elsewhere on the site (SEO step 5, 31 Dec 2026) */
+.xl{margin:12px 0 0;font-size:15px} .xl a,.thead .meta a{color:var(--accent);text-decoration:none;font-weight:600}
+
 /* About this text: what it is, when, why read it (copy from granth-library/three-texts.json, the same as the Library cards) */
 .about3{margin:8px 0 20px;padding:14px 16px 6px;border:1px solid var(--line);border-radius:16px;background:var(--surface,var(--card,transparent))}
 .about3>summary{cursor:pointer;list-style:none;display:flex;align-items:center;min-height:32px;font:600 15px var(--f-ui);color:var(--muted)} .about3>summary::-webkit-details-marker{display:none}
