@@ -25,36 +25,56 @@
   });
 
   var SIZES = [0.9, 1, 1.15, 1.3], LABELS = ['A\u2212', 'A', 'A+', 'A++'];
+  /* Theme and text size are shared with the rest of Gitagraph ("gg-theme", "gg-size"): a choice made there holds here,
+     and a choice made here is written back. Gitagraph's four sizes map onto ours by position. */
+  var GG_SIZES = [0.9, 1, 1.12, 1.25];
+  function gg(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function ggSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function curScale() {
+    var i = GG_SIZES.indexOf(parseFloat(gg('gg-size')));
+    return i >= 0 ? SIZES[i] : parseFloat(get('scale') || '1');
+  }
+  function setScale(v) {
+    set('scale', String(v));
+    var i = SIZES.indexOf(parseFloat(v));
+    if (i >= 0) ggSet('gg-size', String(GG_SIZES[i]));
+    root.style.setProperty('--scale', v);
+  }
+  function setTheme(night) {
+    set('theme', night ? 'night' : 'day');
+    ggSet('gg-theme', night ? 'dark' : 'light');
+    if (night) root.setAttribute('data-theme', 'night'); else root.removeAttribute('data-theme');
+  }
   function paint() {
-    var scale = parseFloat(get('scale') || '1');
+    var scale = curScale();
     var step = d.getElementById('step');
     if (step) step.textContent = LABELS[SIZES.indexOf(scale)] || 'A';
     var mode = d.getElementById('mode');
     if (mode) mode.setAttribute('aria-pressed', root.getAttribute('data-theme') === 'night' ? 'true' : 'false');
     each('[data-scale]', function (b) { b.classList.toggle('on', parseFloat(b.dataset.scale) === scale); });
+    var night = root.getAttribute('data-theme') === 'night';
+    each('[data-theme-set]', function (b) { b.classList.toggle('on', (b.dataset.themeSet === 'night') === night); });
   }
+  each('[data-theme-set]', function (b) {
+    b.onclick = function () { setTheme(b.dataset.themeSet === 'night'); paint(); };
+  });
   each('[data-scale]', function (b) {
     b.onclick = function () {
-      set('scale', b.dataset.scale);
-      root.style.setProperty('--scale', b.dataset.scale);
+      setScale(b.dataset.scale);
       paint();
     };
   });
   var modeBtn = d.getElementById('mode');
   if (modeBtn) {
     modeBtn.onclick = function () {
-      if (root.getAttribute('data-theme') === 'night') { set('theme', 'day'); root.removeAttribute('data-theme'); }
-      else { set('theme', 'night'); root.setAttribute('data-theme', 'night'); }
+      setTheme(root.getAttribute('data-theme') !== 'night');
       paint();
     };
   }
   var stepper = d.getElementById('step');
   if (stepper) {
     stepper.onclick = function () {
-      var cur = parseFloat(get('scale') || '1');
-      var next = SIZES[(SIZES.indexOf(cur) + 1) % SIZES.length];
-      set('scale', String(next));
-      root.style.setProperty('--scale', next);
+      setScale(SIZES[(SIZES.indexOf(curScale()) + 1) % SIZES.length]);
       paint();
     };
   }
