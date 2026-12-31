@@ -36,6 +36,7 @@ body.smv-page header.top .gg .mark{width:28px;height:28px}
 .tkdeep summary{font:600 14px var(--f-ui);color:var(--ink);padding:12px 0;cursor:pointer}
 .tksa{font-family:var(--f-skt);font-size:calc(19px*var(--scale,1));line-height:1.8;margin:0 0 12px;white-space:pre-line}
 .tknote{font:400 15.5px/1.6 var(--f-ui);color:var(--muted);margin:0 0 14px}
+.tknarr{margin:22px 0 0}
 .tkset{margin-top:28px;border-radius:16px;background:var(--sunk);padding:16px 18px}
 .tksrc{font:400 13.5px/1.55 var(--f-ui);color:var(--muted);margin:26px 0 0}
 :root[data-sa="off"] .tksa{display:none}

@@ -44,7 +44,7 @@ self.addEventListener("fetch", e => {
 
   // own files: answer from the cache at once, refresh it in the background
   if (url.origin === self.location.origin) {
-    if (!MINE.has(url.pathname) && !LAZY.some(d => url.pathname.startsWith(d)) && !url.pathname.startsWith(FONTS)) return;
+    if (!MINE.has(url.pathname) && !LAZY.some(d => url.pathname.startsWith(d)) && !url.pathname.startsWith(FONTS) && url.pathname !== "/shared/d3.min.js") return;
     e.respondWith(caches.open(CACHE).then(c => c.match(req).then(hit => {
       const net = fetch(req).then(res => { if (res.ok) c.put(req, res.clone()); return res; }).catch(() => hit);
       return hit || net;

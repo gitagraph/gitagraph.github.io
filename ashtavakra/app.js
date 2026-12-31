@@ -1212,7 +1212,7 @@ function exploreView(){
 }
 function stopGraph(){ if(graph){ graph.destroy(); graph = null; } }
 // d3 is loaded only when the map opens, never on reading pages (the app build points D3_SRC at its bundled copy)
-const D3_SRC = "https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js";
+const D3_SRC = "/shared/d3.min.js";
 let d3Load = null;
 const loadD3 = () => window.d3 ? Promise.resolve() : (d3Load = d3Load || new Promise((ok, fail) => {
   const sc = document.createElement("script"); sc.src = D3_SRC; sc.async = true; sc.onload = ok; sc.onerror = () => { d3Load = null; fail(); };
