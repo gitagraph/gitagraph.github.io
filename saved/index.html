@@ -21,7 +21,7 @@ for(const t of TEXTS){
     total += refs.length;
     html += `<h2><span class="l-en">${esc(t.en)}</span><span class="l-hi">${esc(t.hi)}</span> · ${refs.length}</h2><ol class="saved-list" style="--c:${t.c}">` + refs.map(id => {
       const s = t.st[id];
-      return `<li><a href="../${t.path}story/${encodeURIComponent(id)}/"><span class="ch" style="color:inherit"><span class="l-en">${esc(s[1])}</span><span class="l-hi">${esc(s[2])}</span></span><span class="go" aria-hidden="true">→</span></a></li>`; }).join("") + "</ol>";
+      return `<li><a ${"href"}="../${t.path}story/${encodeURIComponent(id)}/"><span class="ch" style="color:inherit"><span class="l-en">${esc(s[1])}</span><span class="l-hi">${esc(s[2])}</span></span><span class="go" aria-hidden="true">→</span></a></li>`; }).join("") + "</ol>";
     continue;
   }
   refs = (Array.isArray(refs) ? refs : []).filter(r => /^\d+\.\d+$/.test(r)).sort((a,b) => { const [ac,av] = a.split(".").map(Number), [bc,bv] = b.split(".").map(Number); return ac-bc || av-bv; });
@@ -29,7 +29,7 @@ for(const t of TEXTS){
   total += refs.length;
   html += `<h2><span class="l-en">${esc(t.en)}</span><span class="l-hi">${esc(t.hi)}</span> · ${refs.length}</h2><ol class="saved-list" style="--c:${t.c}">` + refs.map(r => {
     const [c,v] = r.split("."), ch = t.ch[c] || ["",""];
-    return `<li><a href="../${t.path}chapter/${c}/verse/${v}/"><span class="rf">${r}</span><span class="ch"><span class="l-en">${esc(ch[0])}</span><span class="l-hi">${esc(ch[1])}</span></span><span class="go" aria-hidden="true">→</span></a></li>`; }).join("") + "</ol>";
+    return `<li><a ${"href"}="../${t.path}chapter/${c}/verse/${v}/"><span class="rf">${r}</span><span class="ch"><span class="l-en">${esc(ch[0])}</span><span class="l-hi">${esc(ch[1])}</span></span><span class="go" aria-hidden="true">→</span></a></li>`; }).join("") + "</ol>";
 }
 document.getElementById("saved").innerHTML = html;
 document.getElementById("none").hidden = total > 0;

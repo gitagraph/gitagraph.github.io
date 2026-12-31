@@ -36,7 +36,7 @@ const dark = () => { const t = document.documentElement.dataset.theme; return t 
 let shown = {};
 // the other books (Vedas, Panchatantra, Puranas, Samvad): matched on title and description. Not in the Android app, which carries the three texts only.
 const APP = location.hostname === "localhost";
-const BK = x => `<li><a href="../${x[0]}"><span class="tt">${esc(x[1])}</span><span class="tx" style="color:var(--muted)">${esc(x[2])}</span><span class="sn">${esc(x[3])}</span></a></li>`;
+const BK = x => `<li><a ${"href"}="../${x[0]}"><span class="tt">${esc(x[1])}</span><span class="tx" style="color:var(--muted)">${esc(x[2])}</span><span class="sn">${esc(x[3])}</span></a></li>`;
 function run(){
   const raw = $("q").value.trim(), lang = L();
   try{ sessionStorage.setItem("gg-search-q", raw); }catch(e){}   // kept for Back; never written into the address
@@ -66,15 +66,15 @@ function run(){
         (items.length > list.length ? `<button class="smore" type="button" data-more="${key}">${esc(t.more(items.length))}</button>` : "") + `</section>`;
     };
     if(!ref && words.length){
-      group("q", t.q, find("q", x => hit(x.n)), x => `<li><a href="../gita/questions/${x[0]}/"><span class="tt">${esc(x[1])}</span></a></li>`, 5);
-      group("h", t.h, find("h", x => hit(x.n), true), x => `<li><a href="../${D.texts[x[0]][0]}topic/${encodeURIComponent(x[1])}/"><span class="tt">${esc(x[2])}</span><span class="tx" style="color:${col(x[0])}">${esc(D.texts[x[0]][1])}</span><span class="sn">${esc(x[3])}</span></a></li>`, 5);
-      group("ch", t.ch, find("ch", x => hit(x.n)), x => `<li><a href="../${D.texts[x[0]][0]}chapter/${x[1]}/"><span class="tt">${esc(x[2])}</span><span class="tx" style="color:${col(x[0])}">${esc(D.texts[x[0]][1])} · ${esc(t.ch1)} ${x[1]}</span></a></li>`, 5);
-      group("st", t.st, find("st", x => hit(x.n)), x => `<li><a href="../${D.texts[x[0]][0]}story/${encodeURIComponent(x[1])}/"><span class="tt">${esc(x[2])}</span><span class="tx" style="color:${col(x[0])}">${esc(D.texts[x[0]][1])}</span><span class="sn">${esc(x[3])}</span></a></li>`, 5);
+      group("q", t.q, find("q", x => hit(x.n)), x => `<li><a ${"href"}="../gita/questions/${x[0]}/"><span class="tt">${esc(x[1])}</span></a></li>`, 5);
+      group("h", t.h, find("h", x => hit(x.n), true), x => `<li><a ${"href"}="../${D.texts[x[0]][0]}topic/${encodeURIComponent(x[1])}/"><span class="tt">${esc(x[2])}</span><span class="tx" style="color:${col(x[0])}">${esc(D.texts[x[0]][1])}</span><span class="sn">${esc(x[3])}</span></a></li>`, 5);
+      group("ch", t.ch, find("ch", x => hit(x.n)), x => `<li><a ${"href"}="../${D.texts[x[0]][0]}chapter/${x[1]}/"><span class="tt">${esc(x[2])}</span><span class="tx" style="color:${col(x[0])}">${esc(D.texts[x[0]][1])} · ${esc(t.ch1)} ${x[1]}</span></a></li>`, 5);
+      group("st", t.st, find("st", x => hit(x.n)), x => `<li><a ${"href"}="../${D.texts[x[0]][0]}story/${encodeURIComponent(x[1])}/"><span class="tt">${esc(x[2])}</span><span class="tx" style="color:${col(x[0])}">${esc(D.texts[x[0]][1])}</span><span class="sn">${esc(x[3])}</span></a></li>`, 5);
       if(!APP) group("bk", t.bk, find("bk", x => hit(x.n), true), BK, 6);
     }
     if(ref || words.length) D.texts.forEach((tx, i) => {
       const vs = find("vs", v => v[0] === i && (ref ? (v[1] === +ref[1] && v[2] === +ref[2]) : hit(v.n)), !ref);
-      group("v" + i, tx[1], vs, v => `<li><a href="../${tx[0]}chapter/${v[1]}/verse/${v[2]}/"><span class="rf" style="color:${col(i)}">${v[1]}.${v[2]}</span><span class="sn">${esc(v[3])}</span></a></li>`, 12);
+      group("v" + i, tx[1], vs, v => `<li><a ${"href"}="../${tx[0]}chapter/${v[1]}/verse/${v[2]}/"><span class="rf" style="color:${col(i)}">${v[1]}.${v[2]}</span><span class="sn">${esc(v[3])}</span></a></li>`, 12);
     });
     // nothing word-for-word: treat it as a sentence and show what comes closest, saying plainly that this is a search (a word in a question's own name counts twice)
     if(!total && !ref){
@@ -82,17 +82,17 @@ function run(){
       if(key.length){
         const sc = n => key.reduce((k, w) => k + (n.includes(" " + w) ? 1 : 0), 0), need = Math.min(2, key.length);
         const loose = (kind, field, min, cap) => { const a = []; (M[kind] || []).forEach((x, i) => { const k = sc(x[field]) + (kind === "q" ? sc(x.t) : 0); if(k >= min) a.push([k, i]); }); a.sort((p, q) => q[0] - p[0] || p[1] - q[1]); return a.slice(0, cap).map(p => D[kind][p[1]]); };
-        group("q", t.q, loose("q", "n", 1, 3), x => `<li><a href="../gita/questions/${x[0]}/"><span class="tt">${esc(x[1])}</span></a></li>`, 3);
-        group("st", t.st, loose("st", "n", need, 4), x => `<li><a href="../${D.texts[x[0]][0]}story/${encodeURIComponent(x[1])}/"><span class="tt">${esc(x[2])}</span><span class="tx" style="color:${col(x[0])}">${esc(D.texts[x[0]][1])}</span><span class="sn">${esc(x[3])}</span></a></li>`, 4);
+        group("q", t.q, loose("q", "n", 1, 3), x => `<li><a ${"href"}="../gita/questions/${x[0]}/"><span class="tt">${esc(x[1])}</span></a></li>`, 3);
+        group("st", t.st, loose("st", "n", need, 4), x => `<li><a ${"href"}="../${D.texts[x[0]][0]}story/${encodeURIComponent(x[1])}/"><span class="tt">${esc(x[2])}</span><span class="tx" style="color:${col(x[0])}">${esc(D.texts[x[0]][1])}</span><span class="sn">${esc(x[3])}</span></a></li>`, 4);
         if(!APP) group("bk", t.bk, loose("bk", "n", need, 4), BK, 4);
         D.texts.forEach((tx, i) => { const vs = loose("vs", "t", need, 400).filter(v => v[0] === i).slice(0, 6);
-          group("v" + i, tx[1], vs, v => `<li><a href="../${tx[0]}chapter/${v[1]}/verse/${v[2]}/"><span class="rf" style="color:${col(i)}">${v[1]}.${v[2]}</span><span class="sn">${esc(v[3])}</span></a></li>`, 6); });
+          group("v" + i, tx[1], vs, v => `<li><a ${"href"}="../${tx[0]}chapter/${v[1]}/verse/${v[2]}/"><span class="rf" style="color:${col(i)}">${v[1]}.${v[2]}</span><span class="sn">${esc(v[3])}</span></a></li>`, 6); });
         if(total) html = `<p class="shint">${esc(t.ask)}</p>` + html;
       }
     }
     // someone who may need a person sees the care note and one gentle way in, not a list of verses about death
     if(CARE.test(raw)){ const low = D.q.find(x => x[0] === "feeling-low");
-      $("out").innerHTML = `<p class="shint care">${esc(t.care)}</p>` + (low ? `<section class="sg"><ul class="sl"><li><a href="../gita/questions/${low[0]}/"><span class="tt">${esc(low[1])}</span></a></li></ul></section>` : ""); return; }
+      $("out").innerHTML = `<p class="shint care">${esc(t.care)}</p>` + (low ? `<section class="sg"><ul class="sl"><li><a ${"href"}="../gita/questions/${low[0]}/"><span class="tt">${esc(low[1])}</span></a></li></ul></section>` : ""); return; }
     $("out").innerHTML = total ? html : `<p class="shint">${esc(t.none)} “${esc(raw)}”</p>`;
   }).catch(() => { $("out").innerHTML = `<p class="shint">${esc(T[lang].fail)}</p>`; });
 }
