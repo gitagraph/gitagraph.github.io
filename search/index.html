@@ -8,15 +8,15 @@
 <main class="wrap">
 <label class="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.6-4.6"/></svg>
 <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="Search all texts"></label>
-<p class="shint" id="hint"><span class="l-en">Search the Bhagavad Gita, the Ashtavakra Gita and the Upanishad stories together. Try a word, a name, a verse number like 2.47, or describe what is on your mind.</span><span class="l-hi">भगवद्गीता, अष्टावक्र गीता और उपनिषद् की कथाओं में एक साथ खोजें। कोई शब्द, नाम, या 2.47 जैसा श्लोक क्रमांक लिखें।</span></p>
+<p class="shint" id="hint"><span class="l-en">Search the Bhagavad Gita, the Ashtavakra Gita, the Upanishad stories and the other books together. Try a word, a name, a verse number like 2.47, or describe what is on your mind.</span><span class="l-hi">भगवद्गीता, अष्टावक्र गीता, उपनिषद् की कथाओं और अन्य पुस्तकों में एक साथ खोजें। कोई शब्द, नाम, या 2.47 जैसा श्लोक क्रमांक लिखें।</span></p>
 <div id="out" aria-live="polite"></div>
 </main>
 <script>
 const $ = id => document.getElementById(id), esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const L = () => document.documentElement.lang === "hi" ? "hi" : "en";
-const T = { en: { ph: "Search verses, ideas, people", none: "Nothing found for", q: "Questions", h: "People and ideas", ch: "Chapters", st: "Stories", more: n => `Show all ${n}`, fail: "Search did not load. Check your connection and try again.", ch1: "Chapter",
+const T = { en: { ph: "Search verses, ideas, people", none: "Nothing found for", q: "Questions", h: "People and ideas", ch: "Chapters", st: "Stories", bk: "More books", more: n => `Show all ${n}`, fail: "Search did not load. Check your connection and try again.", ch1: "Chapter",
                     ask: "These are the closest matches for your words. This is a search of the texts, not an answer written for you.", care: "The Gita offers a way of seeing, not a substitute for support. If this is weighing on you, please talk to someone you trust or a doctor." },
-            hi: { ph: "श्लोक, विचार, पात्र खोजें", none: "कुछ नहीं मिला:", q: "प्रश्न", h: "पात्र और विचार", ch: "अध्याय", st: "कथाएँ", more: n => `सभी ${n} देखें`, fail: "खोज लोड नहीं हुई। कनेक्शन जाँचकर दोबारा कोशिश करें।", ch1: "अध्याय",
+            hi: { ph: "श्लोक, विचार, पात्र खोजें", none: "कुछ नहीं मिला:", q: "प्रश्न", h: "पात्र और विचार", ch: "अध्याय", st: "कथाएँ", bk: "और पुस्तकें", more: n => `सभी ${n} देखें`, fail: "खोज लोड नहीं हुई। कनेक्शन जाँचकर दोबारा कोशिश करें।", ch1: "अध्याय",
                     ask: "आपके शब्दों से सबसे मिलते-जुलते अंश। यह ग्रंथों में खोज है, आपके लिए लिखा गया उत्तर नहीं।", care: "गीता देखने का एक नज़रिया देती है, सहारे का विकल्प नहीं। अगर यह मन पर भारी है, तो किसी भरोसेमंद व्यक्ति या डॉक्टर से बात करें।" } };
 // the same tolerant matching as the readers: krishna, kṛṣṇa and krsna all meet at "krsna"
 const norm = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
@@ -28,12 +28,15 @@ const STOP = { en: new Set(norm("i im ive me my mine am is are was were the a an
 // words that mean someone may need a person, not a page: the same care note the question pages carry is shown first
 const CARE = /suicid|kill myself|end my life|self.?harm|want to die|hurt myself|आत्महत्या|जान दे|मरना चाह|खुद को नुकसान/i;
 function load(lang){
-  return WANT[lang] || (WANT[lang] = fetch(`index-${lang}.json?v=20261230110431`).then(r => { if(!r.ok) throw 0; return r.json(); }).then(d => {
+  return WANT[lang] || (WANT[lang] = fetch(`index-${lang}.json?v=7ce892388c`).then(r => { if(!r.ok) throw 0; return r.json(); }).then(d => {
     d.vs.forEach(v => { v.t = " " + norm(v[3]) + " "; v.n = v.t + norm(v[4]); }); d.h.forEach(h => { h.t = " " + norm(h[2]) + " "; h.n = h.t + norm(h[3]); });
-    d.ch.forEach(c => c.n = norm(c[2])); d.st.forEach(x => x.n = norm(x[2] + " " + x[3] + " " + (x[4] || ""))); d.ch.forEach(c => c.n = " " + c.n); d.st.forEach(x => x.n = " " + x.n); d.q.forEach(x => { x.t = " " + norm(x[1]); x.n = x.t + " " + norm(x[2] || ""); }); return IDX[lang] = d; }).catch(err => { delete WANT[lang]; throw err; }));
+    d.ch.forEach(c => c.n = norm(c[2])); d.st.forEach(x => x.n = norm(x[2] + " " + x[3] + " " + (x[4] || ""))); d.ch.forEach(c => c.n = " " + c.n); d.st.forEach(x => x.n = " " + x.n); (d.bk || []).forEach(x => { x.t = " " + norm(x[1]) + " "; x.n = x.t + norm(x[3] + " " + (x[4] || "")); }); d.q.forEach(x => { x.t = " " + norm(x[1]); x.n = x.t + " " + norm(x[2] || ""); }); return IDX[lang] = d; }).catch(err => { delete WANT[lang]; throw err; }));
 }
 const dark = () => { const t = document.documentElement.dataset.theme; return t === "dark" || (t !== "light" && matchMedia("(prefers-color-scheme: dark)").matches); };
 let shown = {};
+// the other books (Vedas, Panchatantra, Puranas, Samvad): matched on title and description. Not in the Android app, which carries the three texts only.
+const APP = location.hostname === "localhost";
+const BK = x => `<li><a href="../${x[0]}"><span class="tt">${esc(x[1])}</span><span class="tx" style="color:var(--muted)">${esc(x[2])}</span><span class="sn">${esc(x[3])}</span></a></li>`;
 function run(){
   const raw = $("q").value.trim(), lang = L();
   try{ sessionStorage.setItem("gg-search-q", raw); }catch(e){}   // kept for Back; never written into the address
@@ -50,7 +53,7 @@ function run(){
     // whole words in the title or translation first, then partial matches, then matches only in the Sanskrit
     const rank = x => words.every(w => x.t.includes(" " + w + " ")) ? 0 : hit(x.t) ? 1 : 2;
     const find = (key, ok, ranked) => {
-      let ix = []; M[key].forEach((x, i) => { if(ok(x)) ix.push(i); });
+      let ix = []; (M[key] || []).forEach((x, i) => { if(ok(x)) ix.push(i); });
       if(ranked){ const r = new Map(ix.map(i => [i, rank(M[key][i])])); ix.sort((a, b) => r.get(a) - r.get(b) || a - b); }
       return ix.map(i => D[key][i]);
     };
@@ -67,6 +70,7 @@ function run(){
       group("h", t.h, find("h", x => hit(x.n), true), x => `<li><a href="../${D.texts[x[0]][0]}topic/${encodeURIComponent(x[1])}/"><span class="tt">${esc(x[2])}</span><span class="tx" style="color:${col(x[0])}">${esc(D.texts[x[0]][1])}</span><span class="sn">${esc(x[3])}</span></a></li>`, 5);
       group("ch", t.ch, find("ch", x => hit(x.n)), x => `<li><a href="../${D.texts[x[0]][0]}chapter/${x[1]}/"><span class="tt">${esc(x[2])}</span><span class="tx" style="color:${col(x[0])}">${esc(D.texts[x[0]][1])} · ${esc(t.ch1)} ${x[1]}</span></a></li>`, 5);
       group("st", t.st, find("st", x => hit(x.n)), x => `<li><a href="../${D.texts[x[0]][0]}story/${encodeURIComponent(x[1])}/"><span class="tt">${esc(x[2])}</span><span class="tx" style="color:${col(x[0])}">${esc(D.texts[x[0]][1])}</span><span class="sn">${esc(x[3])}</span></a></li>`, 5);
+      if(!APP) group("bk", t.bk, find("bk", x => hit(x.n), true), BK, 6);
     }
     if(ref || words.length) D.texts.forEach((tx, i) => {
       const vs = find("vs", v => v[0] === i && (ref ? (v[1] === +ref[1] && v[2] === +ref[2]) : hit(v.n)), !ref);
@@ -77,9 +81,10 @@ function run(){
       const key = [...new Set(words.filter(w => w.length > 2 && !STOP[from].has(w)))].map(w => /[ऀ-ॿ]/.test(w) ? w : w.slice(0, Math.max(4, w.length - 3)));
       if(key.length){
         const sc = n => key.reduce((k, w) => k + (n.includes(" " + w) ? 1 : 0), 0), need = Math.min(2, key.length);
-        const loose = (kind, field, min, cap) => { const a = []; M[kind].forEach((x, i) => { const k = sc(x[field]) + (kind === "q" ? sc(x.t) : 0); if(k >= min) a.push([k, i]); }); a.sort((p, q) => q[0] - p[0] || p[1] - q[1]); return a.slice(0, cap).map(p => D[kind][p[1]]); };
+        const loose = (kind, field, min, cap) => { const a = []; (M[kind] || []).forEach((x, i) => { const k = sc(x[field]) + (kind === "q" ? sc(x.t) : 0); if(k >= min) a.push([k, i]); }); a.sort((p, q) => q[0] - p[0] || p[1] - q[1]); return a.slice(0, cap).map(p => D[kind][p[1]]); };
         group("q", t.q, loose("q", "n", 1, 3), x => `<li><a href="../gita/questions/${x[0]}/"><span class="tt">${esc(x[1])}</span></a></li>`, 3);
         group("st", t.st, loose("st", "n", need, 4), x => `<li><a href="../${D.texts[x[0]][0]}story/${encodeURIComponent(x[1])}/"><span class="tt">${esc(x[2])}</span><span class="tx" style="color:${col(x[0])}">${esc(D.texts[x[0]][1])}</span><span class="sn">${esc(x[3])}</span></a></li>`, 4);
+        if(!APP) group("bk", t.bk, loose("bk", "n", need, 4), BK, 4);
         D.texts.forEach((tx, i) => { const vs = loose("vs", "t", need, 400).filter(v => v[0] === i).slice(0, 6);
           group("v" + i, tx[1], vs, v => `<li><a href="../${tx[0]}chapter/${v[1]}/verse/${v[2]}/"><span class="rf" style="color:${col(i)}">${v[1]}.${v[2]}</span><span class="sn">${esc(v[3])}</span></a></li>`, 6); });
         if(total) html = `<p class="shint">${esc(t.ask)}</p>` + html;
