@@ -2,8 +2,44 @@
 body.smv-page .gtabs,body.smv-page header.top .gnav,body.smv-page header.top .gsearch{display:none!important}
 body.smv-page{padding-bottom:env(safe-area-inset-bottom,0px)!important}
 body.smv-page header.top #lang{margin-left:auto}
-body.smv-page header.top .gg{display:flex;align-items:center;flex:none;min-height:44px;padding-right:12px;margin-right:2px;border-right:1px solid var(--line)}
+body.smv-page header.top .gg{display:flex;align-items:center;flex:none;min-height:44px;padding-right:12px;margin-right:12px;border-right:1px solid var(--line)}
 body.smv-page header.top .gg .mark{width:28px;height:28px}
+/* the book page as a list, and the text-first discussion page (31 Dec 2026) */
+.tkw{max-width:720px;margin:0 auto;padding:26px 20px 40px}
+.tkk{font:600 12px var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+:root[lang=hi] .tkk,:root[lang=hi] .tkh2,:root[lang=hi] .tklab{letter-spacing:.04em;font-size:13.5px}
+.tkw h1{font-family:var(--f-read);font-weight:600;font-size:40px;line-height:1.14;margin:0 0 8px;color:var(--ink)}
+:root[lang=hi] .tkw h1{font-family:var(--f-hi);font-weight:400;line-height:1.4}
+.tksub{font-family:var(--f-read);font-style:italic;font-size:calc(21px*var(--scale,1));line-height:1.4;color:var(--accent);margin:0 0 14px}
+.tklede{font-family:var(--f-read);font-size:calc(19px*var(--scale,1));line-height:1.6;color:var(--ink);margin:0 0 22px}
+.tklede.l-hi,.tksub.l-hi,.tkp.l-hi,.tkrow .l-hi{font-family:var(--f-hi);font-style:normal}
+.tkh2{font:600 12px var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:30px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.tkrow{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.tkrow.tkplain{grid-template-columns:1fr auto;padding:12px 0}
+.tktl{width:72px;height:72px}
+.tkrow b{display:block;font-family:var(--f-read);font-weight:600;font-size:calc(19px*var(--scale,1));line-height:1.3;color:var(--ink)}
+.tkrow em{display:block;font-family:var(--f-read);font-style:italic;font-size:calc(17px*var(--scale,1));line-height:1.4;color:var(--accent);margin-top:2px}
+.tkrow small{display:block;font:400 13.5px/1.4 var(--f-ui);color:var(--muted);margin-top:3px}
+.tkgo{font:600 18px var(--f-ui);color:var(--muted)}
+.tkback{font:600 14px var(--f-ui);color:var(--muted);text-decoration:none;display:inline-block;margin-bottom:18px}
+.tkart{display:block;width:100%;height:auto;margin:6px 0 4px}
+.tkwho{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 20px}
+.tkwho div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--surface)}
+.tkwho b{display:block;font-family:var(--f-read);font-weight:600;font-size:calc(17px*var(--scale,1))}
+.tkwho div>span{font:400 14px/1.5 var(--f-ui);color:var(--muted)}
+.tkturn{margin:20px 0 0;padding-left:14px;border-left:3px solid var(--line)}
+.tkturn.tkans{border-left-color:var(--accent)}
+.tklab{font:600 12px var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.tkans .tklab{color:var(--accent)}
+.tkp{font-family:var(--f-read);font-size:calc(19px*var(--scale,1));line-height:1.6;margin:0;color:var(--ink)}
+.tkdeep{margin:12px 0 0;border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:0 14px}
+.tkdeep summary{font:600 14px var(--f-ui);color:var(--ink);padding:12px 0;cursor:pointer}
+.tksa{font-family:var(--f-skt);font-size:calc(19px*var(--scale,1));line-height:1.8;margin:0 0 12px;white-space:pre-line}
+.tknote{font:400 15.5px/1.6 var(--f-ui);color:var(--muted);margin:0 0 14px}
+.tkset{margin-top:28px;border-radius:16px;background:var(--sunk);padding:16px 18px}
+.tksrc{font:400 13.5px/1.55 var(--f-ui);color:var(--muted);margin:26px 0 0}
+:root[data-sa="off"] .tksa{display:none}
+@media (min-width:760px){.tkw{padding-top:44px}.tkw h1{font-size:50px}}
 .sm-sw{max-width:1180px;margin:0 auto;padding:0 56px}
 .sm-sv-kick{font:600 12px var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
 :root[lang=hi] .sm-sv-kick{letter-spacing:.04em;font-size:13.5px}
