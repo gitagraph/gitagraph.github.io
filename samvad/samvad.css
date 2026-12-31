@@ -2,7 +2,7 @@
 body.smv-page .gtabs,body.smv-page header.top .gnav,body.smv-page header.top .gsearch{display:none!important}
 body.smv-page{padding-bottom:env(safe-area-inset-bottom,0px)!important}
 body.smv-page header.top #lang{margin-left:auto}
-body.smv-page header.top .gg{display:flex;align-items:center;flex:none;min-height:44px;padding-right:12px;margin-right:12px;border-right:1px solid var(--line)}
+body.smv-page header.top .gg{display:flex;align-items:center;flex:none;min-height:44px;padding-right:12px;margin-right:2px;border-right:1px solid var(--line)}
 body.smv-page header.top .gg .mark{width:28px;height:28px}
 /* the book page as a list, and the text-first discussion page (31 Dec 2026) */
 .tkw{max-width:720px;margin:0 auto;padding:26px 20px 40px}
