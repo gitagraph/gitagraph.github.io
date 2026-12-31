@@ -1,0 +1,664 @@
+{
+ "reads": [
+  {
+   "slug": "give-your-best-loosen-your-grip",
+   "issue": 1,
+   "source_date": "2026-11-26",
+   "pin": null,
+   "en": {
+    "theme": "Give your best. Loosen your grip.",
+    "thread": "THE ART OF LETTING GO",
+    "ref": "BHAGAVAD GITA · 2.47",
+    "word": "समत्वम्",
+    "translit": "samatvam",
+    "gloss": "equanimity"
+   },
+   "hi": {
+    "theme": "अपना श्रेष्ठ दें। पकड़ थोड़ी ढीली करें।",
+    "thread": "पकड़ ढीली करने की कला",
+    "ref": "भगवद्गीता · 2.47",
+    "word": "समत्वम्",
+    "translit": "samatvam",
+    "gloss": "मन की समता"
+   }
+  },
+  {
+   "slug": "say-what-is-true-make-it-useful",
+   "issue": 2,
+   "source_date": "2026-11-27",
+   "pin": null,
+   "en": {
+    "theme": "Say what is true. Make it useful.",
+    "thread": "THE PAUSE BEFORE YOU REPLY",
+    "ref": "BHAGAVAD GITA · 17.15",
+    "word": "हितम्",
+    "translit": "hitam",
+    "gloss": "beneficial"
+   },
+   "hi": {
+    "theme": "सच कहें। उसे हितकारी बनाएँ।",
+    "thread": "उत्तर देने से पहले का विराम",
+    "ref": "भगवद्गीता · 17.15",
+    "word": "हितम्",
+    "translit": "hitam",
+    "gloss": "हितकारी"
+   }
+  },
+  {
+   "slug": "your-mind-wandered-begin-again",
+   "issue": 3,
+   "source_date": "2026-11-28",
+   "pin": null,
+   "en": {
+    "theme": "Your mind wandered. Begin again.",
+    "thread": "THE PRACTICE OF RETURNING",
+    "ref": "BHAGAVAD GITA · 6.26",
+    "word": "अभ्यासः",
+    "translit": "abhyasah",
+    "gloss": "repeated practice"
+   },
+   "hi": {
+    "theme": "मन भटका है। फिर से शुरू करें।",
+    "thread": "लौटने का अभ्यास",
+    "ref": "भगवद्गीता · 6.26",
+    "word": "अभ्यासः",
+    "translit": "abhyasah",
+    "gloss": "बार-बार किया गया अभ्यास"
+   }
+  },
+  {
+   "slug": "leave-room-for-a-better-question",
+   "issue": 4,
+   "source_date": "2026-11-29",
+   "pin": null,
+   "en": {
+    "theme": "Leave room for a better question.",
+    "thread": "THE COURAGE TO LEARN",
+    "ref": "BHAGAVAD GITA · 4.34",
+    "word": "परिप्रश्नः",
+    "translit": "pariprashnah",
+    "gloss": "searching inquiry"
+   },
+   "hi": {
+    "theme": "एक बेहतर प्रश्न के लिए जगह रखें।",
+    "thread": "सीखने का साहस",
+    "ref": "भगवद्गीता · 4.34",
+    "word": "परिप्रश्नः",
+    "translit": "pariprashnah",
+    "gloss": "गहरी जिज्ञासा"
+   }
+  },
+  {
+   "slug": "give-what-is-useful-leave-room-for-dignity",
+   "issue": 5,
+   "source_date": "2026-11-30",
+   "pin": null,
+   "en": {
+    "theme": "Give what is useful. Leave room for dignity.",
+    "thread": "THE CARE INSIDE A GIFT",
+    "ref": "BHAGAVAD GITA · 17.20",
+    "word": "दानम्",
+    "translit": "danam",
+    "gloss": "giving"
+   },
+   "hi": {
+    "theme": "जो उपयोगी हो, दें। गरिमा के लिए जगह रखें।",
+    "thread": "देने के भीतर की संवेदना",
+    "ref": "भगवद्गीता · 17.20",
+    "word": "दानम्",
+    "translit": "danam",
+    "gloss": "देना"
+   }
+  },
+  {
+   "slug": "disagree-keep-the-person-in-view",
+   "issue": 6,
+   "source_date": "2026-12-01",
+   "pin": null,
+   "en": {
+    "theme": "Disagree. Keep the person in view.",
+    "thread": "FIRMNESS WITHOUT HOSTILITY",
+    "ref": "BHAGAVAD GITA · 12.13",
+    "word": "मैत्री",
+    "translit": "maitri",
+    "gloss": "friendliness"
+   },
+   "hi": {
+    "theme": "असहमत हों। व्यक्ति को ओझल न होने दें।",
+    "thread": "बिना द्वेष की दृढ़ता",
+    "ref": "भगवद्गीता · 12.13",
+    "word": "मैत्री",
+    "translit": "maitri",
+    "gloss": "मित्रभाव"
+   }
+  },
+  {
+   "slug": "the-return-matters-more-than-the-perfect-streak",
+   "issue": 7,
+   "source_date": "2026-12-02",
+   "pin": null,
+   "en": {
+    "theme": "Your mind wandered. Begin again.",
+    "thread": "THE PRACTICE OF RETURNING",
+    "ref": "BHAGAVAD GITA · 6.26",
+    "word": "अभ्यास",
+    "translit": "abhyasa",
+    "gloss": "practice"
+   },
+   "hi": {
+    "theme": "मन भटक गया। फिर लौट आएँ।",
+    "thread": "लौटने का अभ्यास",
+    "ref": "भगवद्गीता · 6.26",
+    "word": "अभ्यास",
+    "translit": "abhyasa",
+    "gloss": "अभ्यास"
+   }
+  },
+  {
+   "slug": "when-does-more-become-enough",
+   "issue": 8,
+   "source_date": "2026-12-03",
+   "pin": null,
+   "en": {
+    "theme": "When does “more” become enough?",
+    "thread": "LEARNING WHAT IS ENOUGH",
+    "ref": "BHAGAVAD GITA · 2.70",
+    "word": "संतोष",
+    "translit": "santosha",
+    "gloss": "contentment"
+   },
+   "hi": {
+    "theme": "“और” कब पर्याप्त होगा?",
+    "thread": "पर्याप्त को पहचानना",
+    "ref": "भगवद्गीता · 2.70",
+    "word": "संतोष",
+    "translit": "santosha",
+    "gloss": "संतोष"
+   }
+  },
+  {
+   "slug": "before-you-pass-it-on",
+   "issue": 9,
+   "source_date": "2026-12-04",
+   "pin": null,
+   "en": {
+    "theme": "Before you pass it on.",
+    "thread": "TRUTH BEFORE TRANSMISSION",
+    "ref": "BHAGAVAD GITA · 17.15",
+    "word": "सत्य",
+    "translit": "satya",
+    "gloss": "truth"
+   },
+   "hi": {
+    "theme": "आगे भेजने से पहले।",
+    "thread": "भेजने से पहले सत्य",
+    "ref": "भगवद्गीता · 17.15",
+    "word": "सत्य",
+    "translit": "satya",
+    "gloss": "सत्य"
+   }
+  },
+  {
+   "slug": "leave-room-to-be-taught",
+   "issue": 10,
+   "source_date": "2026-12-05",
+   "pin": null,
+   "en": {
+    "theme": "Leave room to be taught.",
+    "thread": "STAYING TEACHABLE",
+    "ref": "BHAGAVAD GITA · 4.34",
+    "word": "परिप्रश्न",
+    "translit": "pariprashna",
+    "gloss": "searching inquiry"
+   },
+   "hi": {
+    "theme": "सीखने की जगह रहने दें।",
+    "thread": "सीखने की जगह बनाए रखना",
+    "ref": "भगवद्गीता · 4.34",
+    "word": "परिप्रश्न",
+    "translit": "pariprashna",
+    "gloss": "गहन प्रश्न"
+   }
+  },
+  {
+   "slug": "find-the-effort-you-can-sustain",
+   "issue": 11,
+   "source_date": "2026-12-06",
+   "pin": null,
+   "en": {
+    "theme": "Find the effort you can sustain.",
+    "thread": "EFFORT WITH A RHYTHM",
+    "ref": "BHAGAVAD GITA · 6.17",
+    "word": "युक्त",
+    "translit": "yukta",
+    "gloss": "well-proportioned"
+   },
+   "hi": {
+    "theme": "ऐसा प्रयास खोजें जो निभ सके।",
+    "thread": "प्रयास की लय",
+    "ref": "भगवद्गीता · 6.17",
+    "word": "युक्त",
+    "translit": "yukta",
+    "gloss": "उचित अनुपात में"
+   }
+  },
+  {
+   "slug": "let-a-difficult-moment-stay-a-moment",
+   "issue": 12,
+   "source_date": "2026-12-07",
+   "pin": null,
+   "en": {
+    "theme": "Let a difficult moment stay a moment.",
+    "thread": "MEETING WHAT CHANGES",
+    "ref": "BHAGAVAD GITA · 2.14",
+    "word": "अनित्य",
+    "translit": "anitya",
+    "gloss": "impermanent"
+   },
+   "hi": {
+    "theme": "कठिन क्षण को एक क्षण रहने दें।",
+    "thread": "बदलाव से मिलना",
+    "ref": "भगवद्गीता · 2.14",
+    "word": "अनित्य",
+    "translit": "anitya",
+    "gloss": "अनित्य"
+   }
+  },
+  {
+   "slug": "help-the-shared-work-move",
+   "issue": 13,
+   "source_date": "2026-12-08",
+   "pin": null,
+   "en": {
+    "theme": "Help the shared work move.",
+    "thread": "THE GOOD WE HOLD TOGETHER",
+    "ref": "BHAGAVAD GITA · 3.20",
+    "word": "लोकसंग्रह",
+    "translit": "lokasangraha",
+    "gloss": "holding the world together"
+   },
+   "hi": {
+    "theme": "साझा काम को आगे बढ़ाएँ।",
+    "thread": "साथ सँभाला जाने वाला कल्याण",
+    "ref": "भगवद्गीता · 3.20",
+    "word": "लोकसंग्रह",
+    "translit": "lokasangraha",
+    "gloss": "जगत को सँभालना"
+   }
+  },
+  {
+   "slug": "give-anger-a-pause",
+   "issue": 14,
+   "source_date": "2026-12-09",
+   "pin": null,
+   "en": {
+    "theme": "Give anger a pause.",
+    "thread": "ANGER AND DISCERNMENT",
+    "ref": "BHAGAVAD GITA · 2.62–63",
+    "word": "क्रोध",
+    "translit": "krodha",
+    "gloss": "anger"
+   },
+   "hi": {
+    "theme": "क्रोध को थोड़ा विराम दें।",
+    "thread": "क्रोध और विवेक",
+    "ref": "भगवद्गीता · 2.62–63",
+    "word": "क्रोध",
+    "translit": "krodha",
+    "gloss": "क्रोध"
+   }
+  },
+  {
+   "slug": "make-your-words-worth-trusting",
+   "issue": 15,
+   "source_date": "2026-12-10",
+   "pin": null,
+   "en": {
+    "theme": "Make your words worth trusting.",
+    "thread": "WORDS WORTH TRUSTING",
+    "ref": "BHAGAVAD GITA · 17.15",
+    "word": "सत्य",
+    "translit": "satya",
+    "gloss": "truth"
+   },
+   "hi": {
+    "theme": "आपकी बात भरोसे योग्य हो।",
+    "thread": "भरोसे योग्य वाणी",
+    "ref": "भगवद्गीता · 17.15",
+    "word": "सत्य",
+    "translit": "satya",
+    "gloss": "सत्य"
+   }
+  },
+  {
+   "slug": "ask-the-question-you-still-have",
+   "issue": 16,
+   "source_date": "2026-12-11",
+   "pin": null,
+   "en": {
+    "theme": "Ask the question you still have.",
+    "thread": "REMAIN A LEARNER",
+    "ref": "BHAGAVAD GITA · 4.34",
+    "word": "परिप्रश्न",
+    "translit": "pariprashna",
+    "gloss": "searching inquiry"
+   },
+   "hi": {
+    "theme": "जो प्रश्न बाकी है, उसे पूछें।",
+    "thread": "सीखने की जगह रखें",
+    "ref": "भगवद्गीता · 4.34",
+    "word": "परिप्रश्न",
+    "translit": "pariprashna",
+    "gloss": "गहराई से प्रश्न"
+   }
+  },
+  {
+   "slug": "return-to-the-next-good-step",
+   "issue": 17,
+   "source_date": "2026-12-13",
+   "pin": null,
+   "en": {
+    "theme": "Return to the next good step.",
+    "thread": "THE PRACTICE OF RETURNING",
+    "ref": "BHAGAVAD GITA · 6.26",
+    "word": "मनस्",
+    "translit": "manas",
+    "gloss": "mind"
+   },
+   "hi": {
+    "theme": "अगले अच्छे कदम पर लौटें।",
+    "thread": "लौटने का अभ्यास",
+    "ref": "भगवद्गीता · 6.26",
+    "word": "मनस्",
+    "translit": "manas",
+    "gloss": "मन"
+   }
+  },
+  {
+   "slug": "let-enough-have-a-place",
+   "issue": 18,
+   "source_date": "2026-12-14",
+   "pin": null,
+   "en": {
+    "theme": "Let enough have a place.",
+    "thread": "RECOGNISING ENOUGH",
+    "ref": "BHAGAVAD GITA · 2.70",
+    "word": "काम",
+    "translit": "kama",
+    "gloss": "desire"
+   },
+   "hi": {
+    "theme": "पर्याप्त को भी जगह दें।",
+    "thread": "पर्याप्त को पहचानें",
+    "ref": "भगवद्गीता · 2.70",
+    "word": "काम",
+    "translit": "kama",
+    "gloss": "कामना"
+   }
+  },
+  {
+   "slug": "give-respect-before-you-know-the-title",
+   "issue": 19,
+   "source_date": "2026-12-15",
+   "pin": null,
+   "en": {
+    "theme": "Give respect before you know the title.",
+    "thread": "REGARD BEYOND THE LABEL",
+    "ref": "BHAGAVAD GITA · 5.18",
+    "word": "समदर्शिन्",
+    "translit": "samadarshin",
+    "gloss": "equal-seeing"
+   },
+   "hi": {
+    "theme": "पद जानने से पहले सम्मान दें।",
+    "thread": "पहचान से आगे सम्मान",
+    "ref": "भगवद्गीता · 5.18",
+    "word": "समदर्शिन्",
+    "translit": "samadarshin",
+    "gloss": "समान दृष्टि"
+   }
+  },
+  {
+   "slug": "ask-what-the-choice-leaves-behind",
+   "issue": 20,
+   "source_date": "2026-12-16",
+   "pin": null,
+   "en": {
+    "theme": "Ask what the choice leaves behind.",
+    "thread": "LOOK BEYOND THE FIRST FEELING",
+    "ref": "BHAGAVAD GITA · 18.36–38",
+    "word": "श्रेयस्",
+    "translit": "shreyas",
+    "gloss": "the good"
+   },
+   "hi": {
+    "theme": "देखें चुनाव पीछे क्या छोड़ेगा।",
+    "thread": "पहली अनुभूति से आगे देखें",
+    "ref": "भगवद्गीता · 18.36–38",
+    "word": "श्रेयस्",
+    "translit": "shreyas",
+    "gloss": "श्रेय"
+   }
+  },
+  {
+   "slug": "let-the-help-be-useful-in-itself",
+   "issue": 21,
+   "source_date": "2026-12-17",
+   "pin": null,
+   "en": {
+    "theme": "Let the help be useful in itself.",
+    "thread": "GIVING WITHOUT A HIDDEN EXCHANGE",
+    "ref": "BHAGAVAD GITA · 17.20",
+    "word": "दान",
+    "translit": "dana",
+    "gloss": "giving"
+   },
+   "hi": {
+    "theme": "मदद अपने आप में उपयोगी हो।",
+    "thread": "छिपे लेनदेन के बिना देना",
+    "ref": "भगवद्गीता · 17.20",
+    "word": "दान",
+    "translit": "dana",
+    "gloss": "दान"
+   }
+  },
+  {
+   "slug": "let-a-correction-improve-the-work",
+   "issue": 22,
+   "source_date": "2026-12-18",
+   "pin": null,
+   "en": {
+    "theme": "Let a correction improve the work.",
+    "thread": "ROOM TO BE CORRECTED",
+    "ref": "BHAGAVAD GITA · 13.7",
+    "word": "अमानित्व",
+    "translit": "amanitva",
+    "gloss": "humility"
+   },
+   "hi": {
+    "theme": "सुधार से काम बेहतर होने दें।",
+    "thread": "सुधार स्वीकारने की जगह",
+    "ref": "भगवद्गीता · 13.7",
+    "word": "अमानित्व",
+    "translit": "amanitva",
+    "gloss": "विनम्रता"
+   }
+  },
+  {
+   "slug": "say-what-helps-without-bending-the-truth",
+   "issue": 23,
+   "source_date": "2026-12-19",
+   "pin": null,
+   "en": {
+    "theme": "Say what helps, without bending the truth.",
+    "thread": "WORDS WITH CARE",
+    "ref": "BHAGAVAD GITA · 17.15",
+    "word": "सत्य",
+    "translit": "satya",
+    "gloss": "truthfulness"
+   },
+   "hi": {
+    "theme": "सच रखते हुए हित की बात कहें।",
+    "thread": "वाणी में सावधानी",
+    "ref": "भगवद्गीता · 17.15",
+    "word": "सत्य",
+    "translit": "satya",
+    "gloss": "सत्यनिष्ठा"
+   }
+  },
+  {
+   "slug": "leave-room-for-a-sustainable-day",
+   "issue": 24,
+   "source_date": "2026-12-20",
+   "pin": null,
+   "en": {
+    "theme": "Leave room for a sustainable day.",
+    "thread": "A MEASURE THAT SUSTAINS",
+    "ref": "BHAGAVAD GITA · 6.17",
+    "word": "युक्त",
+    "translit": "yukta",
+    "gloss": "well-proportioned"
+   },
+   "hi": {
+    "theme": "दिन में निभ सकने वाली जगह रखें।",
+    "thread": "निभ सकने वाला संतुलन",
+    "ref": "भगवद्गीता · 6.17",
+    "word": "युक्त",
+    "translit": "yukta",
+    "gloss": "संतुलित"
+   }
+  },
+  {
+   "slug": "make-room-for-company-that-helps-you-grow",
+   "issue": 25,
+   "source_date": "2026-12-21",
+   "pin": null,
+   "en": {
+    "theme": "Make room for company that helps you grow.",
+    "thread": "COMPANY THAT DEEPENS PRACTICE",
+    "ref": "BHAGAVAD GITA · 10.9",
+    "word": "सत्संग",
+    "translit": "satsanga",
+    "gloss": "holy company"
+   },
+   "hi": {
+    "theme": "बेहतर बनने में सहायक संगति को जगह दें।",
+    "thread": "साधना को गहरा करती संगति",
+    "ref": "भगवद्गीता · 10.9",
+    "word": "सत्संग",
+    "translit": "satsanga",
+    "gloss": "सत्य की संगति"
+   }
+  },
+  {
+   "slug": "begin-with-the-practice-you-can-repeat",
+   "issue": 26,
+   "source_date": "2026-12-23",
+   "pin": null,
+   "en": {
+    "theme": "Begin with the practice you can repeat.",
+    "thread": "A SMALL PRACTICE, REPEATED",
+    "ref": "BHAGAVAD GITA · 12.9",
+    "word": "अभ्यास",
+    "translit": "abhyasa",
+    "gloss": "repeated practice"
+   },
+   "hi": {
+    "theme": "वही अभ्यास शुरू करें जिसे दोहरा सकें।",
+    "thread": "छोटा अभ्यास, बार-बार",
+    "ref": "भगवद्गीता · 12.9",
+    "word": "अभ्यास",
+    "translit": "abhyasa",
+    "gloss": "बार-बार अभ्यास"
+   }
+  },
+  {
+   "slug": "let-judgment-catch-up-before-you-react",
+   "issue": 27,
+   "source_date": "2026-12-28",
+   "pin": null,
+   "en": {
+    "theme": "Let judgment catch up before you react.",
+    "thread": "BEFORE ANGER CHOOSES",
+    "ref": "BHAGAVAD GITA · 2.63",
+    "word": "क्रोध",
+    "translit": "krodha",
+    "gloss": "anger"
+   },
+   "hi": {
+    "theme": "प्रतिक्रिया से पहले विवेक को समय दें।",
+    "thread": "क्रोध के निर्णय से पहले",
+    "ref": "भगवद्गीता · 2.63",
+    "word": "क्रोध",
+    "translit": "krodha",
+    "gloss": "क्रोध"
+   }
+  },
+  {
+   "slug": "meet-a-changing-day-with-steadiness",
+   "issue": 28,
+   "source_date": "2026-12-29",
+   "pin": null,
+   "en": {
+    "theme": "Meet a changing day with steadiness.",
+    "thread": "MEETING CHANGE",
+    "ref": "BHAGAVAD GITA · 2.14",
+    "word": "तितिक्षा",
+    "translit": "titiksha",
+    "gloss": "patient endurance"
+   },
+   "hi": {
+    "theme": "बदलते दिन में धैर्य रखें।",
+    "thread": "बदलाव से मिलना",
+    "ref": "भगवद्गीता · 2.14",
+    "word": "तितिक्षा",
+    "translit": "titiksha",
+    "gloss": "धैर्यपूर्ण सहनशीलता"
+   }
+  },
+  {
+   "slug": "let-your-actions-give-your-words-weight",
+   "issue": 29,
+   "source_date": "2026-12-30",
+   "pin": null,
+   "en": {
+    "theme": "Let your actions give your words weight.",
+    "thread": "WORDS MADE VISIBLE",
+    "ref": "BHAGAVAD GITA · 3.21",
+    "word": "आचार",
+    "translit": "achara",
+    "gloss": "conduct"
+   },
+   "hi": {
+    "theme": "अपने शब्दों को आचरण का बल दें।",
+    "thread": "आचरण में दिखते शब्द",
+    "ref": "भगवद्गीता · 3.21",
+    "word": "आचार",
+    "translit": "achara",
+    "gloss": "आचरण"
+   }
+  },
+  {
+   "slug": "close-the-year-by-naming-what-helped-you",
+   "issue": 30,
+   "source_date": "2026-12-31",
+   "pin": "12-31",
+   "en": {
+    "theme": "Close the year by naming what helped you.",
+    "thread": "REMEMBERING WHAT SUSTAINED US",
+    "ref": "BHAGAVAD GITA · 3.11",
+    "word": "कृतज्ञता",
+    "translit": "kritajnata",
+    "gloss": "gratitude"
+   },
+   "hi": {
+    "theme": "वर्ष के अंत में मिले सहारे को नाम दें।",
+    "thread": "मिले सहारे का स्मरण",
+    "ref": "भगवद्गीता · 3.11",
+    "word": "कृतज्ञता",
+    "translit": "kritajnata",
+    "gloss": "कृतज्ञता"
+   }
+  }
+ ]
+}
