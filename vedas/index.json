@@ -7,7 +7,7 @@
    "accent": "#a3461a",
    "name_en": "Rigveda",
    "name_hi": "ऋग्वेद",
-   "hymns": 1
+   "hymns": 4
   },
   {
    "id": "yajurveda",
@@ -16,7 +16,7 @@
    "accent": "#3f6b2f",
    "name_en": "Yajurveda",
    "name_hi": "यजुर्वेद",
-   "hymns": 1
+   "hymns": 3
   },
   {
    "id": "samaveda",

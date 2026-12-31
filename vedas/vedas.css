@@ -97,6 +97,8 @@
 .vd-tp.vd-ph{aspect-ratio:2/1;align-items:flex-end;overflow:hidden;padding-top:8px;background:color-mix(in srgb,var(--vc) 10%,var(--surface));color:inherit}
 .vd-tp.vd-ph svg{width:100%;opacity:1}
 :root[data-sa="off"] .vd-sa{display:none}
+/* from tablet width up the mantra and its meaning sit on the left, like the opening paragraph; on phones they stay centred */
+@media (min-width:760px){.vd-n,.vd-sa{text-align:left}.vd-sa,.vd-tr,.vd-ex,.vd-more{margin-left:0;margin-right:0}}
 @media(max-width:760px){.vd-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.vd-tile b{font-size:17.5px}
  .vd-covers{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px}.vd-cover b{font-size:18px}
  .vd-lad li{grid-template-columns:6.5em 1fr}.vd-m{padding:28px 0 24px}.vd-lede{font-size:18px}:root[lang=hi] .vd-lede{font-size:19px}}
