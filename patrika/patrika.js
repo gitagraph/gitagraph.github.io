@@ -7,6 +7,8 @@ function pick(){var t=ist(), md=t.slice(5), i;for(i=0;i<R.length;i++)if(R[i][1]=
  return free[((n%free.length)+free.length)%free.length][0]}
 function longDate(){return new Intl.DateTimeFormat(hi?'hi-IN':'en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Kolkata'}).format(new Date())}
 var today=pick(), slug=d.body.getAttribute('data-slug'), front=d.body.hasAttribute('data-front');
+if(d.body.hasAttribute('data-go')){var toHi=false;try{toHi=!hi&&localStorage.getItem('gg-lang')==='hi'}catch(e){}
+ location.replace((toHi?'../../hi/patrika/':'../')+today+'/');return}
 if(front||slug===today){var ds=d.querySelector('[data-pk=date]');if(ds)ds.textContent=longDate();
  var lb=d.querySelector('[data-pk=label]');if(lb)lb.textContent=hi?'आज का पाठ':'TODAY’S READ'}
 if(front&&window.PATRIKA_FRONT){var f=window.PATRIKA_FRONT[today];if(f){
