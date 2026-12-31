@@ -95,3 +95,4 @@ body.smv-page header.top #lang{margin-left:auto}
  .sm-chs{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.sm-scene{grid-template-columns:minmax(0,1fr);gap:20px;padding:18px 0 30px}
  .sm-scene h2{font-size:34px}.sm-say{font-size:calc(20px*var(--scale,1))}.sm-say.l-hi{font-size:calc(21px*var(--scale,1))}.sm-shl{font-size:calc(20px*var(--scale,1))}.sm-art{font-size:calc(18px*var(--scale,1))}.sm-vy .sm-in{padding:36px 18px 48px}}
 :root[data-sa="off"] .sm-shl{display:none}
+picture{display:contents}
