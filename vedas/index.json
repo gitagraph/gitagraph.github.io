@@ -1,0 +1,40 @@
+{
+ "vedas": [
+  {
+   "id": "rigveda",
+   "path": "vedas/rigveda/",
+   "art": "cover-rigveda",
+   "accent": "#a3461a",
+   "name_en": "Rigveda",
+   "name_hi": "ऋग्वेद",
+   "hymns": 1
+  },
+  {
+   "id": "yajurveda",
+   "path": "vedas/yajurveda/",
+   "art": "cover-yajurveda",
+   "accent": "#3f6b2f",
+   "name_en": "Yajurveda",
+   "name_hi": "यजुर्वेद",
+   "hymns": 1
+  },
+  {
+   "id": "samaveda",
+   "path": "vedas/samaveda/",
+   "art": "cover-samaveda",
+   "accent": "#7b3a6b",
+   "name_en": "Samaveda",
+   "name_hi": "सामवेद",
+   "hymns": 1
+  },
+  {
+   "id": "atharvaveda",
+   "path": "vedas/atharvaveda/",
+   "art": "cover-atharvaveda",
+   "accent": "#6b4a2f",
+   "name_en": "Atharvaveda",
+   "name_hi": "अथर्ववेद",
+   "hymns": 1
+  }
+ ]
+}
