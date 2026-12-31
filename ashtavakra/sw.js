@@ -11,6 +11,8 @@ const MINE = new Set(["", "app.css", "app.js", "verses.json", "hubs.json", "mani
 const ROUTES = ["chapter/", "topic/", "explore/", "people-and-ideas/", "search/", "saved/", "about/"].map(p => BASE + p);
 const isPage = p => p === BASE || p === BASE + "index.html" || ROUTES.some(r => p.startsWith(r));
 const CDN = ["fonts.googleapis.com", "fonts.gstatic.com", "cdnjs.cloudflare.com"];
+// the site's own fonts (/shared/webfonts/ since 31 Dec 2026): kept like our own files, so reading offline keeps its typefaces
+const FONTS = "/shared/webfonts/";
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
@@ -39,7 +41,7 @@ self.addEventListener("fetch", e => {
 
   // own files: answer from the cache at once, refresh it in the background
   if (url.origin === self.location.origin) {
-    if (!MINE.has(url.pathname)) return;
+    if (!MINE.has(url.pathname) && !url.pathname.startsWith(FONTS)) return;
     e.respondWith(caches.open(CACHE).then(c => c.match(req).then(hit => {
       const net = fetch(req).then(res => { if (res.ok) c.put(req, res.clone()); return res; }).catch(() => hit);
       return hit || net;
