@@ -42,6 +42,7 @@ html[lang=hi] .brand{font-family:'Noto Serif Devanagari',serif;line-height:1.5}h
 .world .heritage h3{font-size:2.1rem;line-height:1.17;font-weight:400}
 .text-panels.js .text-panel{display:none}.text-panels.js .text-panel.on{display:block}
 .text-panels:not(.js) .text-panel+.text-panel{border-top:1px solid var(--rule);margin-top:22px;padding-top:22px}
+.wa-follow{font-size:.9375rem!important;margin-top:14px!important}.wa-follow a{color:var(--accent);font-weight:600;text-decoration:none}
 .more-reads{font-size:.8125rem!important;margin-top:10px!important}.more-reads a{color:inherit;text-underline-offset:4px}
 .front .opening{border-bottom:1px solid var(--ink)}
 .front-word{padding:34px 0 8px;max-width:620px}
