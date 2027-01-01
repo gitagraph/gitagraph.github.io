@@ -28,7 +28,7 @@ const STOP = { en: new Set(norm("i im ive me my mine am is are was were the a an
 // words that mean someone may need a person, not a page: the same care note the question pages carry is shown first
 const CARE = /suicid|kill myself|end my life|self.?harm|want to die|hurt myself|आत्महत्या|जान दे|मरना चाह|खुद को नुकसान/i;
 function load(lang){
-  return WANT[lang] || (WANT[lang] = fetch(`index-${lang}.json?v=d70af83a0f`).then(r => { if(!r.ok) throw 0; return r.json(); }).then(d => {
+  return WANT[lang] || (WANT[lang] = fetch(`index-${lang}.json?v=7db30b7091`).then(r => { if(!r.ok) throw 0; return r.json(); }).then(d => {
     d.vs.forEach(v => { v.t = " " + norm(v[3]) + " "; v.n = v.t + norm(v[4]); }); d.h.forEach(h => { h.t = " " + norm(h[2]) + " "; h.n = h.t + norm(h[3]); });
     d.ch.forEach(c => c.n = norm(c[2])); d.st.forEach(x => x.n = norm(x[2] + " " + x[3] + " " + (x[4] || ""))); d.ch.forEach(c => c.n = " " + c.n); d.st.forEach(x => x.n = " " + x.n); (d.bk || []).forEach(x => { x.t = " " + norm(x[1]) + " "; x.n = x.t + norm(x[3] + " " + (x[4] || "")); }); d.q.forEach(x => { x.t = " " + norm(x[1]); x.n = x.t + " " + norm(x[2] || ""); }); return IDX[lang] = d; }).catch(err => { delete WANT[lang]; throw err; }));
 }
