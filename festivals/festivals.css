@@ -3,6 +3,7 @@
 :root[lang=hi] .fs-h3{font-family:var(--f-hi);font-weight:400;font-size:26px;line-height:1.4}
 .fs .vd-before{margin:0 0 14px}
 .fs-hero{margin:18px 0 22px}
+.fs .vd-tiles{margin-bottom:24px}.fs .vd-note{margin-top:0}
 .fs .vd-before a{color:var(--vt);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;white-space:nowrap}
 .fs-verse{border-left:3px solid var(--vt);padding:4px 0 4px 18px;margin:22px 0;max-width:40em}
 .fs-verse .vd-sa{text-align:left;margin:0 0 12px;max-width:none}
