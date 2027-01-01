@@ -1,0 +1,477 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gitagraph//Hindu festivals//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hindu festivals 2027 (Gitagraph)
+BEGIN:VEVENT
+UID:20270114-lohri@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Lohri
+DESCRIPTION:लोहड़ी\nhttps://gitagraph.com/festivals/makar-sankranti/
+URL:https://gitagraph.com/festivals/makar-sankranti/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-makar-sankranti-pongal@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Makar Sankranti · Pongal
+DESCRIPTION:मकर संक्रांति · पोंगल\nhttps://gitagraph.com/festivals/makar-sankranti/
+URL:https://gitagraph.com/festivals/makar-sankranti/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-vasant-panchami@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Vasant Panchami
+DESCRIPTION:वसंत पंचमी\nhttps://gitagraph.com/festivals/vasant-panchami/
+URL:https://gitagraph.com/festivals/vasant-panchami/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270306-maha-shivratri@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Maha Shivratri
+DESCRIPTION:महाशिवरात्रि\nhttps://gitagraph.com/festivals/maha-shivratri/
+URL:https://gitagraph.com/festivals/maha-shivratri/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270321-holika-dahan@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Holika Dahan
+DESCRIPTION:होलिका दहन\nhttps://gitagraph.com/festivals/holi/
+URL:https://gitagraph.com/festivals/holi/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-holi@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Holi
+DESCRIPTION:होली\nhttps://gitagraph.com/festivals/holi/
+URL:https://gitagraph.com/festivals/holi/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270407-gudi-padwa-ugadi-chaitra-navratri-begins@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Gudi Padwa · Ugadi · Chaitra Navratri begins
+DESCRIPTION:गुड़ी पड़वा · उगादि · चैत्र नवरात्रि आरंभ\nhttps://gitagraph.com/festivals/gudi-padwa-ugadi/
+URL:https://gitagraph.com/festivals/gudi-padwa-ugadi/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270415-ram-navami@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ram Navami
+DESCRIPTION:राम नवमी\nhttps://gitagraph.com/festivals/ram-navami/
+URL:https://gitagraph.com/festivals/ram-navami/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270420-hanuman-jayanti@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Hanuman Jayanti
+DESCRIPTION:हनुमान जयंती\nhttps://gitagraph.com/festivals/hanuman-jayanti/
+URL:https://gitagraph.com/festivals/hanuman-jayanti/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-akshaya-tritiya@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Akshaya Tritiya
+DESCRIPTION:अक्षय तृतीया\nhttps://gitagraph.com/festivals/akshaya-tritiya/
+URL:https://gitagraph.com/festivals/akshaya-tritiya/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270518-narasimha-jayanti@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Narasimha Jayanti
+DESCRIPTION:नृसिंह जयंती\nhttps://gitagraph.com/festivals/narasimha-jayanti/
+URL:https://gitagraph.com/festivals/narasimha-jayanti/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-buddha-purnima@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha Purnima
+DESCRIPTION:बुद्ध पूर्णिमा\nhttps://gitagraph.com/festivals/
+URL:https://gitagraph.com/festivals/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-vat-savitri-vrat@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Vat Savitri Vrat
+DESCRIPTION:वट सावित्री व्रत\nhttps://gitagraph.com/festivals/vat-savitri/
+URL:https://gitagraph.com/festivals/vat-savitri/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270613-ganga-dussehra@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Ganga Dussehra
+DESCRIPTION:गंगा दशहरा\nhttps://gitagraph.com/festivals/ganga-dussehra/
+URL:https://gitagraph.com/festivals/ganga-dussehra/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-nirjala-ekadashi@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:निर्जला एकादशी\nhttps://gitagraph.com/festivals/ganga-dussehra/
+URL:https://gitagraph.com/festivals/ganga-dussehra/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270618-vat-purnima@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Vat Purnima
+DESCRIPTION:वट पूर्णिमा\nhttps://gitagraph.com/festivals/vat-savitri/
+URL:https://gitagraph.com/festivals/vat-savitri/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-jagannath-rath-yatra@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Jagannath Rath Yatra
+DESCRIPTION:जगन्नाथ रथ यात्रा\nhttps://gitagraph.com/festivals/rath-yatra/
+URL:https://gitagraph.com/festivals/rath-yatra/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-devshayani-ekadashi@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Devshayani Ekadashi
+DESCRIPTION:देवशयनी एकादशी\nhttps://gitagraph.com/festivals/
+URL:https://gitagraph.com/festivals/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270718-guru-purnima@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Guru Purnima
+DESCRIPTION:गुरु पूर्णिमा\nhttps://gitagraph.com/festivals/guru-purnima/
+URL:https://gitagraph.com/festivals/guru-purnima/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270719-sawan-begins-north-india@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Sawan begins (north India)
+DESCRIPTION:सावन आरंभ (उत्तर भारत)\nhttps://gitagraph.com/festivals/sawan/
+URL:https://gitagraph.com/festivals/sawan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270804-hariyali-teej@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Hariyali Teej
+DESCRIPTION:हरियाली तीज\nhttps://gitagraph.com/festivals/teej/
+URL:https://gitagraph.com/festivals/teej/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270806-nag-panchami@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Nag Panchami
+DESCRIPTION:नाग पंचमी\nhttps://gitagraph.com/festivals/nag-panchami/
+URL:https://gitagraph.com/festivals/nag-panchami/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270817-raksha-bandhan@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Raksha Bandhan
+DESCRIPTION:रक्षा बंधन\nhttps://gitagraph.com/festivals/raksha-bandhan/
+URL:https://gitagraph.com/festivals/raksha-bandhan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270820-kajari-teej@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Kajari Teej
+DESCRIPTION:कजरी तीज\nhttps://gitagraph.com/festivals/teej/
+URL:https://gitagraph.com/festivals/teej/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270825-krishna-janmashtami@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Krishna Janmashtami
+DESCRIPTION:श्रीकृष्ण जन्माष्टमी\nhttps://gitagraph.com/festivals/janmashtami/
+URL:https://gitagraph.com/festivals/janmashtami/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270903-hartalika-teej@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Hartalika Teej
+DESCRIPTION:हरतालिका तीज\nhttps://gitagraph.com/festivals/teej/
+URL:https://gitagraph.com/festivals/teej/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270904-ganesh-chaturthi@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Ganesh Chaturthi
+DESCRIPTION:गणेश चतुर्थी\nhttps://gitagraph.com/festivals/ganesh-chaturthi/
+URL:https://gitagraph.com/festivals/ganesh-chaturthi/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270912-onam@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Onam
+DESCRIPTION:ओणम\nhttps://gitagraph.com/festivals/onam/
+URL:https://gitagraph.com/festivals/onam/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914-anant-chaturdashi-ganesh-visarjan@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Anant Chaturdashi · Ganesh Visarjan
+DESCRIPTION:अनंत चतुर्दशी · गणेश विसर्जन\nhttps://gitagraph.com/festivals/ganesh-chaturthi/
+URL:https://gitagraph.com/festivals/ganesh-chaturthi/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270916-pitru-paksha-begins@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Pitru Paksha begins
+DESCRIPTION:पितृ पक्ष आरंभ\nhttps://gitagraph.com/festivals/pitru-paksha/
+URL:https://gitagraph.com/festivals/pitru-paksha/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929-sarva-pitru-amavasya@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Sarva Pitru Amavasya
+DESCRIPTION:सर्वपितृ अमावस्या\nhttps://gitagraph.com/festivals/pitru-paksha/
+URL:https://gitagraph.com/festivals/pitru-paksha/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-sharad-navratri-begins@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Sharad Navratri begins
+DESCRIPTION:शारदीय नवरात्रि आरंभ\nhttps://gitagraph.com/festivals/navratri/
+URL:https://gitagraph.com/festivals/navratri/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271007-durga-ashtami@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Durga Ashtami
+DESCRIPTION:दुर्गा अष्टमी\nhttps://gitagraph.com/festivals/navratri/
+URL:https://gitagraph.com/festivals/navratri/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271008-maha-navami@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Maha Navami
+DESCRIPTION:महानवमी\nhttps://gitagraph.com/festivals/navratri/
+URL:https://gitagraph.com/festivals/navratri/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271009-dussehra-vijayadashami@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Dussehra (Vijayadashami)
+DESCRIPTION:दशहरा (विजयादशमी)\nhttps://gitagraph.com/festivals/dussehra/
+URL:https://gitagraph.com/festivals/dussehra/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018-karwa-chauth@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Karwa Chauth
+DESCRIPTION:करवा चौथ\nhttps://gitagraph.com/festivals/karwa-chauth/
+URL:https://gitagraph.com/festivals/karwa-chauth/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027-dhanteras@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Dhanteras
+DESCRIPTION:धनतेरस\nhttps://gitagraph.com/festivals/diwali/
+URL:https://gitagraph.com/festivals/diwali/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-naraka-chaturdashi-chhoti-diwali@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Naraka Chaturdashi (Chhoti Diwali)
+DESCRIPTION:नरक चतुर्दशी (छोटी दीवाली)\nhttps://gitagraph.com/festivals/diwali/
+URL:https://gitagraph.com/festivals/diwali/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-diwali-lakshmi-puja@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Diwali · Lakshmi Puja
+DESCRIPTION:दीपावली · लक्ष्मी पूजा\nhttps://gitagraph.com/festivals/diwali/
+URL:https://gitagraph.com/festivals/diwali/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271030-govardhan-puja@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Govardhan Puja
+DESCRIPTION:गोवर्धन पूजा\nhttps://gitagraph.com/festivals/govardhan-puja/
+URL:https://gitagraph.com/festivals/govardhan-puja/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-bhai-dooj@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Bhai Dooj
+DESCRIPTION:भाई दूज\nhttps://gitagraph.com/festivals/diwali/
+URL:https://gitagraph.com/festivals/diwali/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-chhath-puja@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Chhath Puja
+DESCRIPTION:छठ पूजा\nhttps://gitagraph.com/festivals/chhath-puja/
+URL:https://gitagraph.com/festivals/chhath-puja/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-dev-uthani-ekadashi@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Dev Uthani Ekadashi
+DESCRIPTION:देवउठनी एकादशी\nhttps://gitagraph.com/festivals/tulsi-vivah/
+URL:https://gitagraph.com/festivals/tulsi-vivah/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271111-tulsi-vivah@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Tulsi Vivah
+DESCRIPTION:तुलसी विवाह\nhttps://gitagraph.com/festivals/tulsi-vivah/
+URL:https://gitagraph.com/festivals/tulsi-vivah/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271114-kartik-purnima-dev-deepawali@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Kartik Purnima · Dev Deepawali
+DESCRIPTION:कार्तिक पूर्णिमा · देव दीपावली\nhttps://gitagraph.com/festivals/dev-deepawali/
+URL:https://gitagraph.com/festivals/dev-deepawali/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-gita-jayanti-mokshada-ekadashi@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Gita Jayanti · Mokshada Ekadashi
+DESCRIPTION:गीता जयंती · मोक्षदा एकादशी\nhttps://gitagraph.com/festivals/gita-jayanti/
+URL:https://gitagraph.com/festivals/gita-jayanti/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213-datta-jayanti@gitagraph.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Datta Jayanti
+DESCRIPTION:दत्त जयंती\nhttps://gitagraph.com/festivals/
+URL:https://gitagraph.com/festivals/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
