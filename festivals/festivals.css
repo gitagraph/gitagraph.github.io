@@ -1,0 +1,29 @@
+
+.fs-h3{font-family:var(--f-read);font-weight:600;font-size:25px;line-height:1.25;margin:0 0 10px;color:var(--ink)}
+:root[lang=hi] .fs-h3{font-family:var(--f-hi);font-weight:400;font-size:26px;line-height:1.4}
+.fs .vd-before{margin:0 0 14px}
+.fs-hero{margin:18px 0 22px}
+.fs .vd-before a{color:var(--vt);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;white-space:nowrap}
+.fs-verse{border-left:3px solid var(--vt);padding:4px 0 4px 18px;margin:22px 0;max-width:40em}
+.fs-verse .vd-sa{text-align:left;margin:0 0 12px;max-width:none}
+.fs-verse .vd-tr{margin:0 0 8px}
+.fs-verse .vd-facts{margin:0}
+.fs-go{margin:2px 0 0}
+.fs-go a{font:600 15.5px var(--f-ui);color:var(--vt);text-decoration:none}
+.fs-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 18px;list-style:none;margin:0;padding:0;align-items:start}
+.fs-tile{display:block;text-decoration:none;color:var(--ink)}
+.fs-tp{display:flex;align-items:center;justify-content:center;aspect-ratio:3/2;border-radius:12px;background:var(--c);color:#fff;
+  background-image:linear-gradient(160deg,rgb(255 255 255 / .12),rgb(0 0 0 / .26))}
+.fs-tp svg{display:block;width:76%;height:auto}
+.fs-k{display:block;font:600 12px var(--f-ui);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:12px 0 3px}
+:root[lang=hi] .fs-k{letter-spacing:0;text-transform:none;font-size:13.5px}
+.fs-tile b{display:block;font-family:var(--f-read);font-weight:600;font-size:18px;line-height:1.25}
+:root[lang=hi] .fs-tile b{font-family:var(--f-hi);font-weight:400;font-size:19px;line-height:1.4}
+.fs-s{display:block;font:400 13.5px var(--f-ui);color:var(--muted);margin-top:5px}
+.fs-map{display:flex;align-items:center;gap:18px;max-width:44em;box-sizing:border-box;padding:14px 18px;border:1px solid var(--line);border-radius:16px;
+  background:var(--surface);text-decoration:none;color:var(--ink);margin:0 0 12px}
+.fs-map svg{width:84px;height:84px;flex:none;color:var(--vt)}
+.fs-map b{display:block;font:600 17px var(--f-ui);margin:0 0 2px}
+.fs-map i{font:400 15px/1.5 var(--f-ui);color:var(--muted);font-style:normal}
+.fs-list{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:26px 18px}
+@media(max-width:760px){.fs-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.fs-h3{font-size:22px}:root[lang=hi] .fs-h3{font-size:23px}}
