@@ -4,6 +4,16 @@
 .fs .vd-before{margin:0 0 14px}
 .fs-hero{margin:18px 0 22px}
 .fs .vd-tiles{margin-bottom:24px}.fs .vd-note{margin-top:0}
+.vd-scene .fs-thr{fill:none;stroke:var(--vt);stroke-width:3.5;stroke-linecap:round}
+.fs-sam{display:block;max-width:44em;box-sizing:border-box;border:1px solid var(--line);border-radius:16px;background:var(--surface);text-decoration:none;color:var(--ink);overflow:hidden;margin:18px 0 8px}
+.fs-sam svg{display:block;width:100%;height:auto;background:color-mix(in srgb,var(--ink) 4%,transparent)}
+.fs-sam>span{display:block;padding:14px 18px 16px}
+.fs-sam b{display:block;font-family:var(--f-read);font-weight:600;font-size:21px;line-height:1.25}
+:root[lang=hi] .fs-sam b{font-family:var(--f-hi);font-weight:400;font-size:22px;line-height:1.4}
+.fs-sam i{display:block;font:400 15.5px/1.55 var(--f-ui);font-style:normal;color:var(--muted);margin:4px 0 10px}
+.fs-sam u{font:600 15.5px var(--f-ui);color:var(--vt);text-decoration:none}
+.fs-more{font:400 15px/1.7 var(--f-ui);color:var(--muted);margin:36px 0 0;max-width:44em}
+.fs-more a{color:var(--vt);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
 .fs .vd-before a{color:var(--vt);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;white-space:nowrap}
 .fs-verse{border-left:3px solid var(--vt);padding:4px 0 4px 18px;margin:22px 0;max-width:40em}
 .fs-verse .vd-sa{text-align:left;margin:0 0 12px;max-width:none}
