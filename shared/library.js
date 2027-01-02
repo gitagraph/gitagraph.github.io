@@ -92,3 +92,4 @@
     .then(j => { lib = j; try { localStorage.setItem(KEY, JSON.stringify(j)); } catch (e) {} draw(); })
     .catch(() => {});
 })();
+(function(){var s=document.createElement('script');s.src='/shared/share.js';document.head.appendChild(s)})();   // the Share button, where the page has none (shared/share.js)

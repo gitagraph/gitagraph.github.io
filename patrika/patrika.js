@@ -27,3 +27,4 @@ var ps=d.querySelector('.text-panels');if(ps){ps.classList.add('js');var tabs=d.
 var ab=d.getElementById('about'),eb=d.getElementById('editorial'),cb=d.getElementById('close-about');
 if(ab&&eb&&ab.showModal){eb.addEventListener('click',function(){ab.showModal()});if(cb)cb.addEventListener('click',function(){ab.close()})}
 })();
+(function(){var s=document.createElement('script');s.src='/shared/share.js';document.head.appendChild(s)})();   // the Share button, where the page has none (shared/share.js)

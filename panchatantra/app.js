@@ -281,3 +281,4 @@
   fit();
   window.addEventListener('resize', fit);
 })();
+(function(){var s=document.createElement('script');s.src='/shared/share.js';document.head.appendChild(s)})();   // the Share button, where the page has none (shared/share.js)

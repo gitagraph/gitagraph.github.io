@@ -368,3 +368,4 @@
     if ((e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey && (e.key === "k" || e.key === "K") && GGShell.root != null) { e.preventDefault(); location.href = GGShell.root + "search/"; }
   }); }
 })();
+(function(){var s=document.createElement('script');s.src='/shared/share.js';document.head.appendChild(s)})();   // the Share button, where the page has none (shared/share.js)
