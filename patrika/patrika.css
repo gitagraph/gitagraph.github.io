@@ -35,7 +35,10 @@ html[lang=hi] .brand{font-family:'Noto Serif Devanagari',serif;line-height:1.5}h
 /* ---- Gitagraph edition ---- */
 .language a{color:inherit;text-decoration:none;display:inline-block;line-height:1.5}
 .gg-date{display:flex;align-items:center;gap:12px;min-height:26px}
-.gg-home{display:inline-flex;align-items:center}
+.gg-home{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);min-height:32px}.gg-home b{font-weight:600;font-size:17px;letter-spacing:0}
+@media(max-width:640px){.utility{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center}.gg-date{display:contents}.gg-date [data-pk=date]:not(:empty){order:3;flex:0 0 100%;text-align:center;border:0!important;padding:8px 0 0!important}}
+.gg-next{display:flex;flex-direction:column;align-items:center;gap:10px;margin:30px auto 0;max-width:420px}.gg-next h3{margin:0 0 4px;font-size:22px}
+.gg-next a,.endnote .gg-next a{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;box-sizing:border-box;padding:10px 20px;border:0;border-radius:3px;background:#364b38;color:#fff;font-size:16px;line-height:1.35;text-decoration:none}.gg-next a:last-child,.endnote .gg-next a:last-child{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .gg-home svg{width:26px;height:26px;display:block}.gg-home .bk{fill:var(--ink)}.gg-home .ct{fill:var(--paper)}.gg-home .nd{fill:#c2570c}
 .gg-date [data-pk=date]:not(:empty){border-left:1px solid var(--rule);padding-left:12px}
 .world .heritage{border-top:0;padding-top:0;margin-top:0}
